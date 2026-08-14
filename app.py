@@ -6,9 +6,8 @@ app = Flask(__name__)
 CORS(app)
 
 # 🔑 your supabase details
-url = "https://ycxurxtebwmyjthllsmm.supabase.co"
-key = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InljeHVyeHRlYndteWp0aGxsc21tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MzM4MDMsImV4cCI6MjEwMTUwOTgwM30.1o-t2DQq-BQ9UnqZdCmsLXM-iLomp3iJLQm6rpUJBOU"
-
+url = "YOUR_SUPABASE_URL"
+key = "YOUR_SUPABASE_KEY"
 supabase = create_client(url, key)
 
 # -------- REGISTER API --------
