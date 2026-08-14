@@ -1,0 +1,19 @@
+body {
+    background-image: url("d.img");
+    background-size: cover;        /* full screen */
+    background-repeat: no-repeat;  /* no repeat */
+    background-position: center;   /* center image */
+}
+table {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+}
+input[type="submit"]{
+    background-color:blueviolet;
+    color:burlywood;
+    padding:10px,20px;
+    border:black;
+    font-size:16;
+    cursor:pointer;
+}

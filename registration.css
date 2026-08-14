@@ -1,0 +1,30 @@
+body {
+    background-image: url("f.img");
+    background-size: cover;        /* full screen */
+    background-repeat: no-repeat;  /* no repeat */
+    background-position: center;   /* center image */
+}
+
+table {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+}
+input[type="submit"] {
+    background-color: blue;   /* button color */
+    color: white;            /* text color */
+    padding: 10px 20px;      /* size */
+    border: none;            /* remove border */
+    border-radius: 5px;      /* rounded corners */
+    font-size: 12px;
+    cursor: pointer;         /* hand cursor */
+}
+input[type="reset"] {
+    background-color: blue;   /* button color */
+    color: white;            /* text color */
+    padding: 10px 20px;      /* size */
+    border: none;            /* remove border */
+    border-radius: 5px;      /* rounded corners */
+    font-size: 12px;
+    cursor: pointer;         /* hand cursor */
+}

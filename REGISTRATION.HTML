@@ -1,0 +1,76 @@
+<HTML>
+    <BODY>
+    <TITLE>
+        REGISTRATION FORM
+    </TITLE>
+      <link rel="stylesheet" href="registration.css">
+
+    <H3 ><MARQUEE DIRECTION="RIGHT" bgcolor="skyblue"><B>STUDENT REGISTRATION</B></MARQUEE><H3><BR><BR>
+    <B>
+        <form id="REGFORM" onsubmit="registerUser(event)">
+        <I>
+            <TABLE ALIGN="CENTER">
+                <TR><TD>FIRST NAME:</TD>
+                    <TD><INPUT TYPE="TEXT" id="firstName" placeholder="ENTER FIRST NAME" name="firstName"><BR><BR></TD>
+                </TR>
+                <TR><TD>LAST NAME:</TD>
+                    <TD><INPUT TYPE="TEXT" id="lastName" placeholder="ENTER LAST NAME" name="lastName" ><BR><BR></TD>
+                </TR>
+                <TR><TD>GENDER:</TD>
+                    <TD><INPUT TYPE="RADIO" name="gender" value="male">MALE
+                        <INPUT TYPE="RADIO" name="gender" value="female">FEMALE<BR><BR></TD>
+                </TR>
+                <TR><TD>ROLL NUMBER:</TD>
+                    <TD><INPUT TYPE="text" ID="rollnumber" PLACEHOLDER="ENTER ROLL NUMBER" name="rollnumber"><BR><BR></TD>
+                </TR>
+                <TR><TD>EMAIL ID:</TD>
+                    <TD><INPUT TYPE="EMAIL" ID="email" placeholder="ENTER EMAIL" name="email"><BR><BR></TD>
+                </TR>
+                
+                <TR><TD>BRANCH:</TD>
+                    <TD><SELECT name="branch" >
+                        <OPTION>CSE </OPTION>
+                        <OPTION>CSM </OPTION>
+                        <OPTION>CSD </OPTION>
+                        <OPTION>AIML </OPTION>
+                        <OPTION>IT </OPTION>
+                        </SELECT><br><br></TD>
+                </TR>
+            
+                <tr><TD>MOBILE:</TD>
+                    <TD><INPUT TYPE="text"  ID="mobile" PLACEHOLDER="ENTER MOBILE NUMBER" value="+91" name="mobile"><BR><BR></TD>
+                </TR>
+                <tr><td>PASSWORD:</td>
+                    <td><input type="password" id="password" placeholder="Enter Password"><br><br></td>
+                </tr>
+                <TR><TD>ADDRESS:</TD>
+                    <TD><BR><TEXTAREA ROWS="5" COLS="50"></TEXTAREA><BR><BR></TD>
+                </TR>
+                <TR><TD>COUNTRY:</TD>
+                    <TD><SELECT name="country">
+                        <OPTION>INDIA </OPTION>
+                        <OPTION>AUSTRALIA </OPTION>
+                        <OPTION>USA </OPTION>
+                        <OPTION>UK</OPTION>
+                        <OPTION>CANADA</OPTION>
+                        </SELECT><BR><BR></TD>
+                </TR>
+                <TR><TD>HOBBY:</TD>
+                    <TD><input type="checkbox" name="hobby"  > Reading 
+                        <input type="checkbox" name="hobby" > Sports 
+                        <input type="checkbox" name="hobby"  > Music 
+                        <input type="checkbox" name="hobby" > Travel <br><br></TD>
+                </TR>
+        </I>
+        <TR><TD></TD><TD><input type="submit" value ="SUBMIT">
+                         <input type="reset" value ="RESET"></TD> </TR>
+        <tr><td>
+            <a href="login.html">Go to login</a>
+        </td></tr>
+       </TABLE>
+       <script src="registration.js"></script>
+       
+       
+        </form>
+       </BODY>
+</HTML>
