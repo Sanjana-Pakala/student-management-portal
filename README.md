@@ -1,4 +1,4 @@
-# Student-Management-Portal
+# student-management-portal
 
 # StudentConnect
 
